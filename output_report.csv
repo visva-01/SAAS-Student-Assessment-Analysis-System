@@ -1,0 +1,31 @@
+Student ID,Student Name,Mobile Number,Subject,Mark,Category Number,Category Label,Feedback
+S001,Arun,9876543210,English,78,2,Good performance,Good work. Consistent effort will take you higher.
+S001,Arun,9876543210,Maths,95,1,Very good performance,Excellent! Keep up the outstanding performance.
+S001,Arun,9876543210,Science,88,2,Good performance,Good work. Consistent effort will take you higher.
+S001,Arun,9876543210,Social,65,3,Have to improve performance,Needs improvement. Focus on weak areas.
+S001,Arun,9876543210,Tamil,92,1,Very good performance,Excellent! Keep up the outstanding performance.
+S002,Bala,8765432109,English,62,3,Have to improve performance,Needs improvement. Focus on weak areas.
+S002,Bala,8765432109,Maths,38,4,Need more attention (just passed),Just passed – regular practice and guidance needed.
+S002,Bala,8765432109,Science,55,3,Have to improve performance,Needs improvement. Focus on weak areas.
+S002,Bala,8765432109,Social,72,2,Good performance,Good work. Consistent effort will take you higher.
+S002,Bala,8765432109,Tamil,45,4,Need more attention (just passed),Just passed – regular practice and guidance needed.
+S003,Chitra,7654321098,English,94,1,Very good performance,Excellent! Keep up the outstanding performance.
+S003,Chitra,7654321098,Maths,91,1,Very good performance,Excellent! Keep up the outstanding performance.
+S003,Chitra,7654321098,Science,96,1,Very good performance,Excellent! Keep up the outstanding performance.
+S003,Chitra,7654321098,Social,89,2,Good performance,Good work. Consistent effort will take you higher.
+S003,Chitra,7654321098,Tamil,98,1,Very good performance,Excellent! Keep up the outstanding performance.
+S004,Deepa,6543210987,English,28,5,Need more special care (not even passed),Critical – immediate help and extra classes recommended.
+S004,Deepa,6543210987,Maths,41,4,Need more attention (just passed),Just passed – regular practice and guidance needed.
+S004,Deepa,6543210987,Science,35,4,Need more attention (just passed),Just passed – regular practice and guidance needed.
+S004,Deepa,6543210987,Social,30,5,Need more special care (not even passed),Critical – immediate help and extra classes recommended.
+S004,Deepa,6543210987,Tamil,32,5,Need more special care (not even passed),Critical – immediate help and extra classes recommended.
+S005,Ezhil,5432109876,English,68,3,Have to improve performance,Needs improvement. Focus on weak areas.
+S005,Ezhil,5432109876,Maths,82,2,Good performance,Good work. Consistent effort will take you higher.
+S005,Ezhil,5432109876,Science,71,2,Good performance,Good work. Consistent effort will take you higher.
+S005,Ezhil,5432109876,Social,60,3,Have to improve performance,Needs improvement. Focus on weak areas.
+S005,Ezhil,5432109876,Tamil,75,2,Good performance,Good work. Consistent effort will take you higher.
+S006,Farooq,9876541230,English,45,4,Need more attention (just passed),Just passed – regular practice and guidance needed.
+S006,Farooq,9876541230,Maths,22,5,Need more special care (not even passed),Critical – immediate help and extra classes recommended.
+S006,Farooq,9876541230,Science,18,5,Need more special care (not even passed),Critical – immediate help and extra classes recommended.
+S006,Farooq,9876541230,Social,40,4,Need more attention (just passed),Just passed – regular practice and guidance needed.
+S006,Farooq,9876541230,Tamil,12,5,Need more special care (not even passed),Critical – immediate help and extra classes recommended.
